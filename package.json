@@ -13,7 +13,7 @@
     "@vercel/postgres": "^0.10.0",
     "@vercel/speed-insights": "^1.1.0",
     "framer-motion": "^11.18.2",
-    "next": "15.1.4",
+    "next": "15.1.11",
     "pg": "^8.13.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
